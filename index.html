@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spice Garden Restaurant</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Spice Garden</h1>
+    <p>South Indian &amp; North Indian favourites, made fresh every day.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Popular Dishes</h2>
+      <ul>
+        <li>Masala Dosa - Rs.120</li>
+        <li>Chicken Biryani - Rs.220</li>
+        <li>Paneer Butter Masala - Rs.240</li>
+        <li>Filter Coffee - Rs.40</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Visit Us</h2>
+      <p>Open daily, 8 AM - 10 PM, Chennai</p>
+    </section>
+  </main>
+  <button id="chat-toggle" aria-label="Open chat">Chat</button>
+  <div id="chat-box" hidden>
+    <div id="chat-header">Spice Garden Assistant</div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-row">
+      <input id="chat-input" type="text" placeholder="Ask about menu, timings, location..." />
+      <button id="chat-send">Send</button>
+    </div>
+  </div>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
